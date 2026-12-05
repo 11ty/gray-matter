@@ -226,3 +226,10 @@ matter.clearCache = function() {
   matter.cache = {};
 };
 module.exports = matter;
+
+// Assigned again in a form Node.js can detect, so they are also named exports
+// when this file is imported from ESM.
+module.exports.stringify = matter.stringify;
+module.exports.read = matter.read;
+module.exports.test = matter.test;
+module.exports.language = matter.language;
