@@ -38,7 +38,7 @@
     "test": "mocha"
   },
   "dependencies": {
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.5.1",
     "section-matter": "^1.0.0"
   },
   "devDependencies": {
