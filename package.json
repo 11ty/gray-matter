@@ -25,6 +25,13 @@
     "url": "https://github.com/11ty/gray-matter/issues"
   },
   "license": "MIT",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/11ty"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "files": [
     "gray-matter.d.ts",
     "index.js",
