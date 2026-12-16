@@ -517,7 +517,7 @@ $ npm install && npm test
 ### Contributors
 
 * [zachleat](https://github.com/zachleat)
-* [jonschlinkert](https://github.com/jonschlinkert)
+* [jonschlinkert](https://github.com/jonschlinkert) (original author)
 * [robertmassaioli](https://github.com/robertmassaioli)
 * [RobLoach](https://github.com/RobLoach)
 * [doowb](https://github.com/doowb)
@@ -534,14 +534,6 @@ $ npm install && npm test
 * [ianstormtaylor](https://github.com/ianstormtaylor)
 * [qm3ster](https://github.com/qm3ster)
 * [zachwhaley](https://github.com/zachwhaley)
-
-### Author
-
-**Jon Schlinkert**
-
-* [GitHub Profile](https://github.com/jonschlinkert)
-* [Twitter Profile](https://twitter.com/jonschlinkert)
-* [LinkedIn Profile](https://linkedin.com/in/jonschlinkert)
 
 ### License
 
