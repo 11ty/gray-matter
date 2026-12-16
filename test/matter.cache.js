@@ -53,4 +53,26 @@ describe('.cache', function() {
     assert.equal(typeof matter(fixture).stringify, 'function');
     assert.equal(matter(fixture).stringify(), expected);
   });
+
+  it('should return the same enumerable properties on a cache hit', function() {
+    var input = '---\ntitle: Home\n---\nBody';
+    assert.deepStrictEqual(Object.keys(matter(input)), Object.keys(matter(input)));
+  });
+
+  it('should stringify changes made to a cached file', function() {
+    var input = '---\ntitle: Home\n---\nBody';
+    matter(input);
+    var file = matter(input);
+    file.content = 'Changed';
+    file.data = { title: 'About' };
+    assert.strictEqual(file.stringify(), '---\ntitle: About\n---\nChanged\n');
+  });
+
+  it('should not change the cached language when a cached file is stringified', function() {
+    var input = '---\ntitle: Home\n---\nBody';
+    matter(input);
+    var language = matter(input).language;
+    matter(input).stringify({}, { language: 'json' });
+    assert.strictEqual(matter(input).language, language);
+  });
 });

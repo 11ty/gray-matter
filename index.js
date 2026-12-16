@@ -38,13 +38,12 @@ function matter(input, options) {
 
   if (!options) {
     if (cached) {
-      // Object.assign only copies enumerable properties, so the non-enumerable
-      // ones set by lib/to-file.js have to be copied over explicitly.
+      // Object.assign skips the non-enumerable properties set by lib/to-file.js
       file = Object.assign({}, cached);
-      file.orig = cached.orig;
-      file.language = cached.language;
-      file.matter = cached.matter;
-      file.stringify = cached.stringify;
+      utils.define(file, 'orig', cached.orig);
+      utils.define(file, 'language', cached.language);
+      utils.define(file, 'matter', cached.matter);
+      toFile.defineStringify(file);
       return file;
     }
   }
