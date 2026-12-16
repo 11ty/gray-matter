@@ -7,6 +7,7 @@
 
 'use strict';
 
+var { describe, it } = require('node:test');
 var assert = require('assert');
 var matter = require('../');
 

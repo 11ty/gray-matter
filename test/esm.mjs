@@ -1,3 +1,4 @@
+import { describe, it } from 'node:test';
 import assert from 'node:assert';
 import matter, { language, read, stringify, test } from '../index.js';
 import * as ns from '../index.js';

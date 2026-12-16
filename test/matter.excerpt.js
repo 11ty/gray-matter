@@ -7,7 +7,7 @@
 
 'use strict';
 
-require('mocha');
+var { describe, it } = require('node:test');
 var assert = require('assert');
 var matter = require('..');
 
