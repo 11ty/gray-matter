@@ -5,7 +5,7 @@ Reduced and maintained fork of [`gray-matter` originally by Jon Schlinkert](http
 Current differences:
 
 - [Upstream package last released in 2019](https://github.com/jonschlinkert/gray-matter/releases/tag/4.0.2).
-- Upgrades `js-yaml` major version to v4
+- Upgrades `js-yaml` major version to v5
 - Uses Uint8Array internally instead of Node-env specific Buffer for more runtime compatibility.
 - Removes `javascript` front matter type (removing use of `eval`)
 
