@@ -226,3 +226,9 @@ matter.clearCache = function() {
   matter.cache = {};
 };
 module.exports = matter;
+
+// Node only detects named ESM exports that are assigned directly on `module.exports`.
+module.exports.stringify = matter.stringify;
+module.exports.read = matter.read;
+module.exports.test = matter.test;
+module.exports.language = matter.language;
