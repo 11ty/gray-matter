@@ -1,7 +1,6 @@
 const matter = require('..');
-const green = require('ansi-green');
 
-console.log(green('/* excerpt with custom separator */'));
+console.log('/* excerpt with custom separator */');
 const file = matter([
   '---',
   'foo: bar',

@@ -9,8 +9,20 @@
 
 var { describe, it } = require('node:test');
 var assert = require('assert');
-var File = require('vinyl');
 var matter = require('..');
+
+// Vinyl exposes `path` and `contents` as prototype accessors.
+class File {
+  constructor(options) {
+    this._options = options;
+  }
+  get path() {
+    return this._options.path;
+  }
+  get contents() {
+    return this._options.contents;
+  }
+}
 
 describe('vinyl files', function() {
   it('should take a vinyl file', function() {

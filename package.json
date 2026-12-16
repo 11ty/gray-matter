@@ -49,16 +49,7 @@
     "section-matter": "^1.0.0"
   },
   "devDependencies": {
-    "ansi-green": "^0.1.1",
-    "benchmarked": "^2.0.0",
-    "delimiter-regex": "^2.0.0",
-    "extend-shallow": "^3.0.2",
-    "front-matter": "^2.3.0",
-    "gulp-format-md": "^2.0.0",
-    "minimist": "^1.2.8",
-    "toml": "^2.3.6",
-    "vinyl": "^2.2.1",
-    "write": "^1.0.3"
+    "toml": "^2.3.6"
   },
   "keywords": [
     "assemble",
@@ -98,34 +89,5 @@
     "rules": {
       "no-console": 0
     }
-  },
-  "verb": {
-    "toc": false,
-    "layout": "default",
-    "tasks": [
-      "readme"
-    ],
-    "plugins": [
-      "gulp-format-md"
-    ],
-    "helpers": {
-      "examples": "./examples/helper.js"
-    },
-    "lint": {
-      "reflinks": true
-    },
-    "related": {
-      "list": [
-        "assemble",
-        "metalsmith",
-        "verb"
-      ]
-    },
-    "reflinks": [
-      "generate",
-      "js-yaml",
-      "toml",
-      "update"
-    ]
   }
 }
