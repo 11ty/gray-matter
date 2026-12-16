@@ -68,7 +68,7 @@ Into an object like this:
 * **simple**: main function takes a string and returns an object
 * **accurate**: better at catching and handling edge cases than front-matter parsers that rely on regex for parsing
 * **fast**: faster than other front-matter parsers that use regex for parsing
-* **flexible**: By default, gray-matter is capable of parsing [YAML](https://github.com/nodeca/js-yaml), [JSON](http://en.wikipedia.org/wiki/Json) and JavaScript front-matter. But other [engines](#optionsengines) may be added.
+* **flexible**: By default, gray-matter is capable of parsing [YAML](https://github.com/nodeca/js-yaml) and [JSON](http://en.wikipedia.org/wiki/Json) front-matter. But other [engines](#optionsengines) may be added.
 * **extensible**: Use [custom delimiters](#optionsdelimiters), or add support for [any language](#optionsengines), like [TOML](http://github.com/mojombo/toml).
 * **battle-tested**: used by [assemble](https://github.com/assemble/assemble), [metalsmith](https://github.com/segmentio/metalsmith), [phenomic](https://github.com/phenomic/phenomic), [verb](https://github.com/assemble/verb), [generate](https://github.com/generate/generate), [update](https://github.com/update/update) and many others.
 
@@ -184,7 +184,6 @@ $ node examples/<example_name>
 * [excerpt-separator](examples/excerpt-separator.js)
 * [excerpt-stringify](examples/excerpt-stringify.js)
 * [excerpt](examples/excerpt.js)
-* [javascript](examples/javascript.js)
 * [json-stringify](examples/json-stringify.js)
 * [json](examples/json.js)
 * [restore-empty](examples/restore-empty.js)
@@ -364,7 +363,7 @@ Define custom engines for parsing and/or stringifying front-matter.
 
 **Type**: `Object` Object of engines
 
-**Default**: `JSON`, `YAML` and `JavaScript` are already handled by default.
+**Default**: `JSON` and `YAML` are already handled by default.
 
 **Engine format**
 
