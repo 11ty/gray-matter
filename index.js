@@ -32,7 +32,9 @@ function matter(input, options) {
   }
 
   let file = toFile(input);
-  const cached = matter.cache[file.content];
+  // parseMatter changes `file.content`, so keep the raw input as the cache key
+  const cacheKey = file.content;
+  const cached = matter.cache[cacheKey];
 
   if (!options) {
     if (cached) {
@@ -40,14 +42,18 @@ function matter(input, options) {
       file.orig = cached.orig;
       return file;
     }
-
-    // only cache if there are no options passed. if we cache when options
-    // are passed, we would need to also cache options values, which would
-    // negate any performance benefits of caching
-    matter.cache[file.content] = file;
   }
 
-  return parseMatter(file, options);
+  file = parseMatter(file, options);
+
+  // only cache if there are no options passed. if we cache when options
+  // are passed, we would need to also cache options values, which would
+  // negate any performance benefits of caching
+  if (!options) {
+    matter.cache[cacheKey] = file;
+  }
+
+  return file;
 }
 
 /**
