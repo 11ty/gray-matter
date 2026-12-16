@@ -21,7 +21,7 @@ $ npm install --save @11ty/gray-matter
 
 ## Heads up!
 
-Please see the [changelog](CHANGELOG.md) to learn about breaking changes that were made in v3.0.
+Please see the [changelog](CHANGELOG.md) to learn about the breaking YAML parsing changes in v3.0.
 
 <br />
 
@@ -164,7 +164,7 @@ In addition, the following non-enumberable properties are added to the object to
 If you'd like to test-drive the examples, first clone gray-matter into `my-project` (or wherever you want):
 
 ```sh
-$ git clone https://github.com/jonschlinkert/gray-matter my-project
+$ git clone https://github.com/11ty/gray-matter my-project
 ```
 
 CD into `my-project` and install dependencies:
@@ -195,7 +195,7 @@ $ node examples/<example_name>
 
 ## API
 
-### [matter](index.js#L29)
+### [matter](index.js)
 
 Takes a string or object with `content` property, extracts and parses front-matter from the string, then returns an object with `data`, `content` and other [useful properties](#returned-object).
 
@@ -213,7 +213,7 @@ console.log(matter('---\ntitle: Home\n---\nOther stuff'));
 //=> { data: { title: 'Home'}, content: 'Other stuff' }
 ```
 
-### [.stringify](index.js#L160)
+### [.stringify](index.js)
 
 Stringify an object to YAML or the specified language, and append it to the given string. By default, only YAML and JSON can be stringified. See the [engines](#engines) section to learn how to stringify other languages.
 
@@ -235,7 +235,7 @@ console.log(matter.stringify('foo bar baz', {title: 'Home'}));
 // foo bar baz
 ```
 
-### [.read](index.js#L178)
+### [.read](index.js)
 
 Synchronously read a file from the file system and parse front matter. Returns the same object as the [main function](#matter).
 
@@ -251,7 +251,7 @@ Synchronously read a file from the file system and parse front matter. Returns t
 const file = matter.read('./content/blog-post.md');
 ```
 
-### [.test](index.js#L193)
+### [.test](index.js)
 
 Returns true if the given `string` has front matter.
 
@@ -499,7 +499,7 @@ Decrecated, please use [options.engines](#optionsengines) instead.
 <details>
 <summary><strong>Contributing</strong></summary>
 
-Pull requests and stars are always welcome. For bugs and feature requests, [please create an issue](../../issues/new).
+For bugs and feature requests, [please create an issue](../../issues/new).
 
 </details>
 
@@ -516,25 +516,24 @@ $ npm install && npm test
 
 ### Contributors
 
-| **Commits** | **Contributor** |
-| --- | --- |
-| 179 | [jonschlinkert](https://github.com/jonschlinkert) |
-| 13  | [robertmassaioli](https://github.com/robertmassaioli) |
-| 7   | [RobLoach](https://github.com/RobLoach) |
-| 5   | [doowb](https://github.com/doowb) |
-| 5   | [heymind](https://github.com/heymind) |
-| 3   | [aljopro](https://github.com/aljopro) |
-| 3   | [shawnbot](https://github.com/shawnbot) |
-| 2   | [reccanti](https://github.com/reccanti) |
-| 2   | [onokumus](https://github.com/onokumus) |
-| 2   | [moozzyk](https://github.com/moozzyk) |
-| 2   | [ajaymathur](https://github.com/ajaymathur) |
-| 1   | [Ajedi32](https://github.com/Ajedi32) |
-| 1   | [arlair](https://github.com/arlair) |
-| 1   | [caesar](https://github.com/caesar) |
-| 1   | [ianstormtaylor](https://github.com/ianstormtaylor) |
-| 1   | [qm3ster](https://github.com/qm3ster) |
-| 1   | [zachwhaley](https://github.com/zachwhaley) |
+* [zachleat](https://github.com/zachleat)
+* [jonschlinkert](https://github.com/jonschlinkert)
+* [robertmassaioli](https://github.com/robertmassaioli)
+* [RobLoach](https://github.com/RobLoach)
+* [doowb](https://github.com/doowb)
+* [heymind](https://github.com/heymind)
+* [aljopro](https://github.com/aljopro)
+* [shawnbot](https://github.com/shawnbot)
+* [reccanti](https://github.com/reccanti)
+* [onokumus](https://github.com/onokumus)
+* [moozzyk](https://github.com/moozzyk)
+* [ajaymathur](https://github.com/ajaymathur)
+* [Ajedi32](https://github.com/Ajedi32)
+* [arlair](https://github.com/arlair)
+* [caesar](https://github.com/caesar)
+* [ianstormtaylor](https://github.com/ianstormtaylor)
+* [qm3ster](https://github.com/qm3ster)
+* [zachwhaley](https://github.com/zachwhaley)
 
 ### Author
 

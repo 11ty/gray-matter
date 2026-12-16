@@ -84,10 +84,5 @@
   "browser": {
     "fs": false
   },
-  "typings": "gray-matter.d.ts",
-  "eslintConfig": {
-    "rules": {
-      "no-console": 0
-    }
-  }
+  "typings": "gray-matter.d.ts"
 }
