@@ -49,7 +49,7 @@
     "section-matter": "^1.0.0"
   },
   "devDependencies": {
-    "toml": "^2.3.6"
+    "toml": "^5.0.1"
   },
   "keywords": [
     "assemble",
