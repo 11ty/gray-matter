@@ -8,6 +8,7 @@
 'use strict';
 
 var path = require('path');
+var { describe, it } = require('node:test');
 var assert = require('assert');
 var matter = require('..');
 var fixture = path.join.bind(path, __dirname, 'fixtures');

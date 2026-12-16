@@ -7,9 +7,9 @@
 
 'use strict';
 
+var { describe, it } = require('node:test');
 var assert = require('assert');
 var matter = require('..');
-var extend = require('extend-shallow');
 var toml = require('toml');
 var defaults = {
   engines: {
@@ -18,7 +18,7 @@ var defaults = {
 };
 
 function parse(str, options) {
-  return matter(str, extend({}, defaults, options));
+  return matter(str, Object.assign({}, defaults, options));
 }
 
 describe('parse TOML:', function() {

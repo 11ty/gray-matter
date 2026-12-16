@@ -1,5 +1,4 @@
 const matter = require('..');
-const green = require('ansi-green');
 
 // excerpt as a boolean
 const file1 = matter([
@@ -11,7 +10,7 @@ const file1 = matter([
   'This is content'
 ].join('\n'), {excerpt: true});
 
-console.log(green('/* excerpt: true */'));
+console.log('/* excerpt: true */');
 console.log(file1);
 
 // excerpt as a function
@@ -32,5 +31,5 @@ const file2 = matter([
   'but not this...'
 ].join('\n'), { excerpt: firstFourLines });
 
-console.log(green('/* excerpt: function(file, options) { ... } */'));
+console.log('/* excerpt: function(file, options) { ... } */');
 console.log(file2);

@@ -112,9 +112,9 @@ const matter = require('@11ty/gray-matter');
 Or ESM:
 
 ```js
-import matter = require('@11ty/gray-matter');
+import matter from '@11ty/gray-matter';
 // OR
-import * as matter from '@11ty/gray-matter';
+import { read, stringify, test, language } from '@11ty/gray-matter';
 ```
 
 Pass a string and [options](#options) to gray-matter:

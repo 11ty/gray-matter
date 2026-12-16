@@ -1,6 +1,6 @@
 'use strict';
 
-require('mocha');
+var { describe, it } = require('node:test');
 var assert = require('assert');
 var utils = require('../lib/utils');
 var matter = require('..');

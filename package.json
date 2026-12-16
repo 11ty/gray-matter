@@ -25,6 +25,13 @@
     "url": "https://github.com/11ty/gray-matter/issues"
   },
   "license": "MIT",
+  "funding": {
+    "type": "opencollective",
+    "url": "https://opencollective.com/11ty"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "files": [
     "gray-matter.d.ts",
     "index.js",
@@ -35,24 +42,14 @@
     "node": ">=11"
   },
   "scripts": {
-    "test": "mocha"
+    "test": "node --test"
   },
   "dependencies": {
-    "js-yaml": "^5.2.3",
+    "js-yaml": "^5.5.1",
     "section-matter": "^1.0.0"
   },
   "devDependencies": {
-    "ansi-green": "^0.1.1",
-    "benchmarked": "^2.0.0",
-    "delimiter-regex": "^2.0.0",
-    "extend-shallow": "^3.0.2",
-    "front-matter": "^2.3.0",
-    "gulp-format-md": "^2.0.0",
-    "minimist": "^1.2.8",
-    "mocha": "^11.7.6",
-    "toml": "^2.3.6",
-    "vinyl": "^2.2.1",
-    "write": "^1.0.3"
+    "toml": "^5.0.1"
   },
   "keywords": [
     "assemble",
@@ -92,34 +89,5 @@
     "rules": {
       "no-console": 0
     }
-  },
-  "verb": {
-    "toc": false,
-    "layout": "default",
-    "tasks": [
-      "readme"
-    ],
-    "plugins": [
-      "gulp-format-md"
-    ],
-    "helpers": {
-      "examples": "./examples/helper.js"
-    },
-    "lint": {
-      "reflinks": true
-    },
-    "related": {
-      "list": [
-        "assemble",
-        "metalsmith",
-        "verb"
-      ]
-    },
-    "reflinks": [
-      "generate",
-      "js-yaml",
-      "toml",
-      "update"
-    ]
   }
 }
