@@ -11,7 +11,8 @@ jobs:
       matrix:
         os: ["ubuntu-latest", "windows-latest"]
         node: ["16", "18", "20", "22", "24", "26"]
-        include: ${{ startsWith(github.head_ref || github.ref_name, 'dependabot/github_actions/') && fromJSON('[]') || fromJSON('[{"os":"macos-latest","node":"26"}]') }}
+        # Not using macos-latest
+        include: ${{ startsWith(github.head_ref || github.ref_name, 'dependabot/github_actions/') && fromJSON('[]') || fromJSON('[{"os":"macos-15","node":"26"}]') }}
     name: Node.js ${{ matrix.node }} on ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 7.0.1
